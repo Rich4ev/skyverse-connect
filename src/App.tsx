@@ -10,6 +10,9 @@ function App() {
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/profile" element={<Profile />} />
+          <Route path="/discover" element={<div>Discover Page Coming Soon</div>} />
+          <Route path="/create" element={<div>Create Post Coming Soon</div>} />
+          <Route path="/notifications" element={<div>Notifications Coming Soon</div>} />
         </Routes>
         <BottomNav />
       </div>

@@ -1,53 +1,53 @@
-import { Post } from "@/components/Post";
 import { StoryCard } from "@/components/StoryCard";
-import { BottomNav } from "@/components/BottomNav";
+import { Post } from "@/components/Post";
 import { ScrollArea } from "@/components/ui/scroll-area";
 
-export const Index = () => {
+const Index = () => {
   const stories = [
     { username: "Richard Tea", image: "/lovable-uploads/858179dd-be10-40b0-9933-0f49d697fab6.png", isLive: true },
     { username: "Quiche Hollandaise", image: "/placeholder.svg" },
-    { username: "Max Conversion", image: "/placeholder.svg" },
-    { username: "Fletcher Spinnet", image: "/placeholder.svg" },
-    { username: "Dorothy Lynch", image: "/placeholder.svg" },
+    { username: "Benedict Cucumber", image: "/placeholder.svg" },
+    { username: "Eggs Florentine", image: "/placeholder.svg", isLive: true },
+    { username: "Toast Malone", image: "/placeholder.svg" },
   ];
 
   const posts = [
     {
-      username: "Quiche Hollandaise",
-      timeAgo: "32 minutes ago",
-      content: "Mauris ultrices ut mauris ut elementum nunc. Quisque eu vulputate nunc. Sed odio lectus, malesuada ac eut hendrerit id, aliquet ac eut purus.",
-      likes: 27,
-      userAvatar: "/placeholder.svg"
+      username: "Richard Tea",
+      timeAgo: "2h",
+      content: "Just finished a great coding session! #typescript #react",
+      likes: 42,
+      userAvatar: "/lovable-uploads/858179dd-be10-40b0-9933-0f49d697fab6.png",
+      image: "https://images.unsplash.com/photo-1587620962725-abab7fe55159",
     },
     {
-      username: "Jarvis Pepperspray",
-      timeAgo: "45 minutes ago",
-      content: "Integer interdum ornare lorem. Cras molestie augue quis ex interdum, non suscipit arcu.",
-      likes: 15,
-      image: "/placeholder.svg",
-      userAvatar: "/placeholder.svg"
+      username: "Quiche Hollandaise",
+      timeAgo: "5h",
+      content: "Beautiful sunset today! 🌅",
+      likes: 89,
+      userAvatar: "/placeholder.svg",
+      image: "https://images.unsplash.com/photo-1586791965591-15d8892f6dd6",
     },
   ];
 
   return (
-    <div className="min-h-screen bg-gray-50 pb-16">
-      {/* Header */}
-      <header className="bg-sky-primary text-white p-4 sticky top-0 z-10">
-        <h1 className="text-xl font-semibold">Home</h1>
-      </header>
-
-      {/* Stories */}
-      <ScrollArea className="w-full whitespace-nowrap p-4">
-        <div className="flex gap-4">
+    <div className="pb-20">
+      {/* Stories Section */}
+      <ScrollArea className="w-full whitespace-nowrap rounded-md border">
+        <div className="flex w-max space-x-4 p-4">
           {stories.map((story, index) => (
-            <StoryCard key={index} {...story} />
+            <StoryCard
+              key={index}
+              username={story.username}
+              image={story.image}
+              isLive={story.isLive}
+            />
           ))}
         </div>
       </ScrollArea>
 
       {/* Posts Feed */}
-      <div className="px-4">
+      <div className="space-y-4 p-4">
         {posts.map((post, index) => (
           <Post key={index} {...post} />
         ))}
