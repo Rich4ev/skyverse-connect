@@ -3,7 +3,7 @@ import { StoryCard } from "@/components/StoryCard";
 import { BottomNav } from "@/components/BottomNav";
 import { ScrollArea } from "@/components/ui/scroll-area";
 
-const Index = () => {
+export const Index = () => {
   const stories = [
     { username: "Richard Tea", image: "/lovable-uploads/858179dd-be10-40b0-9933-0f49d697fab6.png", isLive: true },
     { username: "Quiche Hollandaise", image: "/placeholder.svg" },
@@ -52,9 +52,6 @@ const Index = () => {
           <Post key={index} {...post} />
         ))}
       </div>
-
-      {/* Bottom Navigation */}
-      <BottomNav />
     </div>
   );
 };

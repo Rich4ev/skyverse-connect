@@ -1,10 +1,9 @@
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { Card, CardContent, CardHeader } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { Settings, Grid, BookMarked } from "lucide-react";
 import { Post } from "@/components/Post";
 
 export const Profile = () => {
-  // Placeholder data - in a real app this would come from an API
   const user = {
     name: "Sarah Wilson",
     username: "@sarahw",
@@ -74,21 +73,19 @@ export const Profile = () => {
         <div className="grid gap-4">
           <Post
             username="sarahw"
-            avatar={user.avatar}
-            image="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d"
-            caption="Working on some new projects! #coding #developer"
-            likes={124}
-            comments={12}
             timeAgo="2h"
+            content="Working on some new projects! #coding #developer"
+            likes={124}
+            userAvatar={user.avatar}
+            image="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d"
           />
           <Post
             username="sarahw"
-            avatar={user.avatar}
-            image="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158"
-            caption="Beautiful sunset today 🌅 #photography"
-            likes={89}
-            comments={8}
             timeAgo="5h"
+            content="Beautiful sunset today 🌅 #photography"
+            likes={89}
+            userAvatar={user.avatar}
+            image="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158"
           />
         </div>
       </div>
